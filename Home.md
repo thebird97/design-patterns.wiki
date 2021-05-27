@@ -11,4 +11,4 @@ Design patterns may be viewed as a structured approach to computer programming i
 
 ***
 
-# History of design patterns
+## History of design patterns
