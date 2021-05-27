@@ -5,13 +5,13 @@ The process of "looking for patterns" is called pattern mining. Patterns need to
 
 ### Creational Patterns
 This group of design patterns deals with the process of object creation: They create objects for you, and help you avoid having to instantiate objects directly. Your program gains more flexibility in deciding which objects need to be created for a given situation.
-> 1. Simple Factory: this design pattern returns an instance of one of several possible classes, depending on the data provided to it.
-> 2. Factory Method: this design pattern provides a simple decision-making class that returns one of several possible subclasses of an abstract base class, depending on the data that are provided to it.
-> 3. Abstract Factory: this design pattern provides an interface to create and return one of several families of related objects.
-> 4. Singleton: this design pattern represents a class of which there may be no more than one instance. It thus provides a single point of access to that > instance.
-> 5. Builder: this design pattern separates the construction of a complex object from its representation, so that several different representations can 
-> be created, depending on the needs of the program.
-> 6. Prototype: this design pattern starts with an instantiated class, which it copies or clones to make new instances. These instances can then be further tailored using their public methods.
+> 1. Simple Factory:  returns an instance of one of several possible classes, depending on the data provided to it.
+> 2. Factory Method: provides a simple decision-making class that returns one of several possible subclasses of an abstract base class, depending on the data that are provided to it.
+> 3. Abstract Factory:  provides an interface to create and return one of several families of related objects.
+> 4. Singleton:  represents a class of which there may be no more than one instance. It thus provides a single point of access to that > instance.
+> 5. Builder: separates the construction of a complex object from its representation so that several different representations can 
+ be created, depending on the needs of the program.
+> 6. Prototype: starts with an instantiated class, which copies or clones to make new instances. These instances can then be further tailored using their public methods.
 
 ### Structural Patterns
 This group of design patterns deals with the static composition and structure of objects and classes: They help you compose groups of objects into larger structures, such as complex user interfaces and accounting data.
@@ -25,26 +25,24 @@ This group of design patterns deals with the static composition and structure of
 
 ### Behavioral Patterns
 This group of design patterns deals primarily with dynamic interaction among classes and objects: They help you define the communication between objects in your system and how the flow is controlled in a complex program.
-Chain of Responsibility
-This design pattern allows decoupling between objects by passing a request from one object to the next in a chain until the request is recognized.
-Command
-This design pattern utilizes simple objects to represent the execution of software commands, and allows you to support logging and undoable commands.
-Interpreter
-This design pattern provides a definition of how to include language elements within a program.
-Iterator
-This design pattern formalizes the way we move through a list of data within a class.
-Mediator
-This design pattern defines how communication between objects can be simplified by using a separate object to keep all objects from having to know about each other.
-Observer
-This design pattern defines how multiple objects can be notified of a change.
-State
-This design pattern allows an object to modify its behavior when its internal state changes.
-Strategy
-This design pattern encapsulates an algorithm inside a class.
-Template Method
-This design pattern provides an abstract definition of an algorithm.
-Visitor
-This design pattern adds polymorphic functions to a class non-invasively.
+> 1. Chain of Responsibility: allows decoupling between objects by passing a request from one object to the next in a chain until the request is recognized.
+> 2. Command: utilizes simple objects to represent the execution of software commands, and allows you to support logging and undoable commands.
+> 1. Interpreter
+> 1. This design pattern provides a definition of how to include language elements within a program.
+> 1. Iterator
+> 1. This design pattern formalizes the way we move through a list of data within a class.
+> 1. Mediator
+> 1. This design pattern defines how communication between objects can be simplified by using a separate object to keep all objects from having to know about each other.
+> 1. Observer
+> 1. This design pattern defines how multiple objects can be notified of a change.
+> 1. State
+> 1. This design pattern allows an object to modify its behavior when its internal state changes.
+> 1. Strategy
+> 1. This design pattern encapsulates an algorithm inside a class.
+> 1. Template Method
+> 1. This design pattern provides an abstract definition of an algorithm.
+> 1. Visitor
+> 1. This design pattern adds polymorphic functions to a class non-invasively.
 
 
 ## The Parts of Any Design Pattern
