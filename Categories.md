@@ -15,16 +15,13 @@ This group of design patterns deals with the process of object creation: They cr
 
 ### Structural Patterns
 This group of design patterns deals with the static composition and structure of objects and classes: They help you compose groups of objects into larger structures, such as complex user interfaces and accounting data.
-> 1. Adapter: this design pattern can be used to make one class interface match another, for easier programming.
-> 1. Bridge: this design pattern separates an object's interface from its implementation, so you can vary them separately.
-> 1. Composite: this design pattern creates an object (a composition of objects), each of which may be a simple or composite object.
-> 1. Decorator: this design pattern lets you add responsibilities to objects dynamically.
-> 1. Façade
-> 1. This design pattern is used to make a single class represent an entire subsystem.
-> 1. Flyweight
-> 1. This design pattern is used for sharing objects, where each instance does not contain its own state, but stores it externally. This approach allows efficient sharing of objects to save space when there are many instances, but only a few different types.
-> 1. Proxy
-> 1. This design pattern creates a simple object that takes the place of a more complex object which may be invoked later, such as when the program runs in a networked environment.
+> 1. Adapter: can be used to make one class interface match another, for easier programming.
+> 2. Bridge: separates an object's interface from its implementation, so you can vary them separately.
+> 3. Composite: creates an object (a composition of objects), each of which may be a simple or composite object.
+> 4. Decorator: lets you add responsibilities to objects dynamically.
+> 5. Façade: is used to make a single class represent an entire subsystem.
+> 6. Flyweight: is used for sharing objects, where each instance does not contain its own state, but stores it externally. This approach allows efficient > sharing of objects to save space when there are many instances, but only a few different types.
+> 7. Proxy: creates a simple object that takes the place of a more complex object which may be invoked later, such as when the program runs in a networked environment.
 
 ### Behavioral Patterns
 This group of design patterns deals primarily with dynamic interaction among classes and objects: They help you define the communication between objects in your system and how the flow is controlled in a complex program.
