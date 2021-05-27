@@ -27,22 +27,14 @@ This group of design patterns deals with the static composition and structure of
 This group of design patterns deals primarily with dynamic interaction among classes and objects: They help you define the communication between objects in your system and how the flow is controlled in a complex program.
 > 1. Chain of Responsibility: allows decoupling between objects by passing a request from one object to the next in a chain until the request is recognized.
 > 2. Command: utilizes simple objects to represent the execution of software commands, and allows you to support logging and undoable commands.
-> 1. Interpreter
-> 1. This design pattern provides a definition of how to include language elements within a program.
-> 1. Iterator
-> 1. This design pattern formalizes the way we move through a list of data within a class.
-> 1. Mediator
-> 1. This design pattern defines how communication between objects can be simplified by using a separate object to keep all objects from having to know about each other.
-> 1. Observer
-> 1. This design pattern defines how multiple objects can be notified of a change.
-> 1. State
-> 1. This design pattern allows an object to modify its behavior when its internal state changes.
-> 1. Strategy
-> 1. This design pattern encapsulates an algorithm inside a class.
-> 1. Template Method
-> 1. This design pattern provides an abstract definition of an algorithm.
-> 1. Visitor
-> 1. This design pattern adds polymorphic functions to a class non-invasively.
+> 2. Interpreter: provides a definition of how to include language elements within a program.
+> 3. Iterator formalizes the way we move through a list of data within a class.
+> 4. Mediator: defines how communication between objects can be simplified by using a separate object to keep all objects from having to know about each other.
+> 5. Observer: defines how multiple objects can be notified of a change.
+> 7. State: allows an object to modify its behavior when its internal state changes.
+> 8. Strategy: encapsulates an algorithm inside a class.
+> 9. Template Method: provides an abstract definition of an algorithm.
+> 10. Visitor: adds polymorphic functions to a class non-invasively.
 
 
 ## The Parts of Any Design Pattern
