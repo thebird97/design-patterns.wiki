@@ -3,7 +3,7 @@ Design patterns are essentially language-independent, but are often presented in
 The process of "looking for patterns" is called pattern mining. Patterns need to be "recognized" or "discovered", and new ones are "showing up" and being described continually. The original 23 design patterns of the Gang of Four are often grouped into the following three categories:
 
 
-- Creational Patterns
+### - Creational Patterns
 This group of design patterns deals with the process of object creation: They create objects for you, and help you avoid having to instantiate objects directly. Your program gains more flexibility in deciding which objects need to be created for a given situation.
 1. Simple Factory: this design pattern returns an instance of one of several possible classes, depending on the data provided to it.
 2. Factory Method: this design pattern provides a simple decision-making class that returns one of several possible subclasses of an abstract base class, depending on the data that are provided to it.
@@ -11,6 +11,7 @@ This group of design patterns deals with the process of object creation: They cr
 4. Singleton: this design pattern represents a class of which there may be no more than one instance. It thus provides a single point of access to that instance.
 5. Builder: this design pattern separates the construction of a complex object from its representation, so that several different representations can be created, depending on the needs of the program.
 6. Prototype: this design pattern starts with an instantiated class, which it copies or clones to make new instances. These instances can then be further tailored using their public methods.
+
 Structural Patterns
 This group of design patterns deals with the static composition and structure of objects and classes: They help you compose groups of objects into larger structures, such as complex user interfaces and accounting data.
 Adapter
