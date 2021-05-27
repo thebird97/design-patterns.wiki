@@ -5,29 +5,26 @@ The process of "looking for patterns" is called pattern mining. Patterns need to
 
 ### Creational Patterns
 This group of design patterns deals with the process of object creation: They create objects for you, and help you avoid having to instantiate objects directly. Your program gains more flexibility in deciding which objects need to be created for a given situation.
-1. Simple Factory: this design pattern returns an instance of one of several possible classes, depending on the data provided to it.
-2. Factory Method: this design pattern provides a simple decision-making class that returns one of several possible subclasses of an abstract base class, depending on the data that are provided to it.
-3. Abstract Factory: this design pattern provides an interface to create and return one of several families of related objects.
-4. Singleton: this design pattern represents a class of which there may be no more than one instance. It thus provides a single point of access to that instance.
-5. Builder: this design pattern separates the construction of a complex object from its representation, so that several different representations can be created, depending on the needs of the program.
-6. Prototype: this design pattern starts with an instantiated class, which it copies or clones to make new instances. These instances can then be further tailored using their public methods.
+> 1. Simple Factory: this design pattern returns an instance of one of several possible classes, depending on the data provided to it.
+> 2. Factory Method: this design pattern provides a simple decision-making class that returns one of several possible subclasses of an abstract base class, depending on the data that are provided to it.
+> 3. Abstract Factory: this design pattern provides an interface to create and return one of several families of related objects.
+> 4. Singleton: this design pattern represents a class of which there may be no more than one instance. It thus provides a single point of access to that > instance.
+> 5. Builder: this design pattern separates the construction of a complex object from its representation, so that several different representations can 
+> be created, depending on the needs of the program.
+> 6. Prototype: this design pattern starts with an instantiated class, which it copies or clones to make new instances. These instances can then be further tailored using their public methods.
 
 ### Structural Patterns
 This group of design patterns deals with the static composition and structure of objects and classes: They help you compose groups of objects into larger structures, such as complex user interfaces and accounting data.
-Adapter
-This design pattern can be used to make one class interface match another, for easier programming.
-Bridge
-This design pattern separates an object's interface from its implementation, so you can vary them separately.
-Composite
-This design pattern creates an object (a composition of objects), each of which may be a simple or composite object.
-Decorator
-This design pattern lets you add responsibilities to objects dynamically.
-Façade
-This design pattern is used to make a single class represent an entire subsystem.
-Flyweight
-This design pattern is used for sharing objects, where each instance does not contain its own state, but stores it externally. This approach allows efficient sharing of objects to save space when there are many instances, but only a few different types.
-Proxy
-This design pattern creates a simple object that takes the place of a more complex object which may be invoked later, such as when the program runs in a networked environment.
+> 1. Adapter: this design pattern can be used to make one class interface match another, for easier programming.
+> 1. Bridge: this design pattern separates an object's interface from its implementation, so you can vary them separately.
+> 1. Composite: this design pattern creates an object (a composition of objects), each of which may be a simple or composite object.
+> 1. Decorator: this design pattern lets you add responsibilities to objects dynamically.
+> 1. Façade
+> 1. This design pattern is used to make a single class represent an entire subsystem.
+> 1. Flyweight
+> 1. This design pattern is used for sharing objects, where each instance does not contain its own state, but stores it externally. This approach allows efficient sharing of objects to save space when there are many instances, but only a few different types.
+> 1. Proxy
+> 1. This design pattern creates a simple object that takes the place of a more complex object which may be invoked later, such as when the program runs in a networked environment.
 
 ### Behavioral Patterns
 This group of design patterns deals primarily with dynamic interaction among classes and objects: They help you define the communication between objects in your system and how the flow is controlled in a complex program.
